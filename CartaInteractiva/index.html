@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta interactiva</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div id="app">
+
+
+<!-- PANTALLA INICIAL -->
+
+<section id="inicio" class="pantalla activa">
+
+<img class="fondo"
+src="assets/fondos/fondo_inicio.png">
+
+
+<div class="contenido">
+
+<img id="buzon"
+src="assets/buzon/buzon_1.png">
+
+
+<h1>
+Has recibido un regalo
+</h1>
+
+
+<button class="button-abrir" onclick="abrirBuzon()">
+Abrir Buzon
+</button>
+
+
+</div>
+
+</section>
+
+
+
+<!-- CARTA -->
+
+
+<section id="carta" class="pantalla">
+
+<img class="fondo"
+src="assets/fondos/fondo_inicio.png">
+
+<div class="mensaje">
+
+<p>
+Mi regalo para ti.
+</p>
+
+<p>
+El mejor regalo que puedo darte es mi amor y mi cariño.
+</p>
+
+<p> 
+Eres la persona más especial en mi vida y quiero que sepas cuánto te amo.
+</p>
+
+<p>
+Quiero que este regalo sea un recordatorio de lo mucho que significas para mí y de lo agradecido que estoy por tenerte en mi vida.    
+</p>
+
+<p>
+Recuerda que para mi siempre serás la persona más importante y que siempre estaré aquí para ti, en las buenas y en las malas.
+</p>
+
+<p>
+Eres una gran persona y mereces todo lo mejor en la vida. Espero que este regalo te haga sentir especial y amada, porque eso es exactamente lo que eres para mí.
+</p>
+
+
+<button class="button-abrir" onclick="abrirRegalo()">
+Abrir regalo
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- REGALO -->
+
+
+<section id="regalo" class="pantalla">
+
+<img class="fondo"
+src="assets/fondos/fondo_inicio.png">
+
+<div class="contenido">
+
+<img id="regaloAnimacion"
+src="assets/regalo/regalo_1.png">
+
+</div>
+
+
+</section>
+
+
+<!-- MENU -->
+
+
+<section id="menu" class="pantalla">
+
+    <!-- Navegación superior -->
+    <nav class="navbar">
+
+        <button onclick="mostrarSeccion('inicioMenu')">
+            Inicio
+        </button>
+
+        <button onclick="mostrarSeccion('recuerdos')">
+            Recuerdos
+        </button>
+
+        <button onclick="mostrarSeccion('musica')">
+            Música
+        </button>
+
+        <button onclick="mostrarSeccion('Para Ti')">
+            Para Ti
+        </button>
+
+    </nav>
+
+
+    <!-- Contenido -->
+
+    <main class="contenido-menu">
+
+
+        <section id="inicioMenu" class="seccion activa">
+
+            <h1>Feliz Cumpleaños Mi Amor</h1>
+
+            <p>
+                Espero te la pases muy bien hoy mi vida, hoy te dejo este espacio para que recuerdes cosas especiales entre nosotros y de las que te gustas, te amo mucho.
+            </p>
+
+        </section>
+
+
+
+        <section id="recuerdos" class="seccion">
+
+            <div class="galeria">
+
+                <div class="recuerdo">
+                <img src="assets/recuerdos/1.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/2.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/3.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/4.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/5.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/6.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/7.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/8.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/9.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/10.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/11.png">
+                </div>
+                <div class="recuerdo"> 
+                <img src="assets/recuerdos/12.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/13.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/14.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/15.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/16.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/17.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/18.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/19.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/20.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/21.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/22.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/23.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/24.png">
+                </div>
+                <div class="recuerdo">
+                <img src="assets/recuerdos/25.png">
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="musica" class="seccion">
+
+            <div class="canciones">
+
+                <div class="cancion" data-audio="audio/cancion1.mp3">
+                    <img src="assets/musica/portada1.jpg">
+                </div>
+
+                <div class="cancion" data-audio="audio/cancion2.mp3">
+                    <img src="assets/musica/portada2.jpg">
+                </div>
+
+                <div class="cancion" data-audio="audio/cancion3.mp3">
+                    <img src="assets/musica/portada3.jpg">
+                </div>
+
+                <div class="cancion" data-audio="audio/cancion4.mp3">
+                    <img src="assets/musica/portada4.jpg">
+                </div>
+
+                <div class="cancion" data-audio="audio/cancion5.mp3">
+                    <img src="assets/musica/portada5.jpg">
+                </div>
+
+                <div class="cancion" data-audio="audio/cancion6.mp3">
+                    <img src="assets/musica/portada6.jpg">
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="Para Ti" class="seccion">
+
+            <p>
+            Amor, en serio quisiera estar ahí contigo para celebrar tu cumpleaños de la mejor manera, poder abrazarte, acompañarte y darte todos los regalos que mereces, no solo materiales, sino también todo mi amor y mi cariño. 
+            </p>
+
+            <p> 
+            Eres la persona más especial que ha llegado a mi vida, y nunca quiero que ese sentimiento que tengo por ti desaparezca. Eres mi todo, y con cada año que pasa mi amor por ti no disminuye, más bien, crece cada día más.
+            </p>
+
+            <p> 
+            Deseo de todo corazón que la pases increíble en tu día. Tu fecha de nacimiento siempre la recordaré y jamás la olvidaré, porque es el día en que nació el amor de mi vida. Te prometo que nunca, jamás de los jamases, olvidaré una fecha tan especial para mí.    
+            </p>
+
+            <p> 
+            Gracias por existir, por todos los momentos que hemos compartido y por todos los recuerdos que todavía nos faltan por crear. Te amo muchísimo, mi amor. Feliz cumpleaños y felices 22 años. Espero que la vida nos permita seguir juntos, cuidándonos, apoyándonos y construyendo nuestra historia por muchos años más.   
+            </p>
+
+        </section>
+
+
+    </main>
+
+    <div class="reproductor">
+
+        <button id="playPause">
+        ▶
+        </button>
+
+
+        <span id="tiempoActual">
+        00:00
+        </span>
+
+
+        <input 
+        type="range"
+        id="barraProgreso"
+        min="0"
+        max="100"
+        value="0">
+
+
+        <span id="duracion">
+        00:00
+        </span>
+
+
+    </div>
+
+
+    <audio id="audioPlayer"></audio>
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
